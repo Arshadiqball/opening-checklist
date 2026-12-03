@@ -1,0 +1,16 @@
+{
+  "checks": [
+    {
+      "id": "lights",
+      "done": true
+    },
+    {
+      "id": "float",
+      "done": true
+    },
+    {
+      "id": "sign",
+      "done": true
+    }
+  ]
+}
